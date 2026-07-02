@@ -1,2 +1,3 @@
 # My-first-repository
-My first GitHub repository created while learning Git and GitHub.
+Hello! I am learning Git and GitHub.
+I am learning Git and GitHub with ChatGPT.
